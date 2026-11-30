@@ -1,7 +1,7 @@
 {
-  "totalJobs": 252,
-  "californiaJobs": 105,
-  "lastUpdated": "November 23, 2026 at 06:49 PM",
+  "totalJobs": 246,
+  "californiaJobs": 102,
+  "lastUpdated": "November 30, 2026 at 07:47 PM",
   "topCities": [
     {
       "name": "Long Beach",
@@ -21,14 +21,14 @@
     },
     {
       "name": "San Francisco",
-      "count": 6
-    },
-    {
-      "name": "San Rafael",
-      "count": 5
+      "count": 7
     },
     {
       "name": "Wilmington",
+      "count": 4
+    },
+    {
+      "name": "San Rafael",
       "count": 4
     },
     {
@@ -36,11 +36,11 @@
       "count": 4
     },
     {
-      "name": "Larkspur",
+      "name": "Richmond",
       "count": 3
     },
     {
-      "name": "Richmond",
+      "name": "Pacheco",
       "count": 3
     }
   ],
@@ -99,7 +99,7 @@
   "topCompanies": [
     {
       "name": "SSA Marine",
-      "count": 36
+      "count": 37
     },
     {
       "name": "HME Construction",
@@ -114,14 +114,6 @@
       "count": 28
     },
     {
-      "name": "Pasha Group",
-      "count": 14
-    },
-    {
-      "name": "Sealaska",
-      "count": 13
-    },
-    {
       "name": "Total Industries",
       "count": 13
     },
@@ -130,11 +122,19 @@
       "count": 12
     },
     {
+      "name": "Sealaska",
+      "count": 11
+    },
+    {
       "name": "Foss Maritime",
       "count": 10
     },
     {
-      "name": "Marine Group Boat Works",
+      "name": "Pasha Group",
+      "count": 9
+    },
+    {
+      "name": "Phillips 66",
       "count": 9
     }
   ]
