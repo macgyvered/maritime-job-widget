@@ -1,11 +1,11 @@
 {
-  "totalJobs": 246,
-  "californiaJobs": 102,
-  "lastUpdated": "November 30, 2026 at 07:47 PM",
+  "totalJobs": 242,
+  "californiaJobs": 99,
+  "lastUpdated": "December 07, 2026 at 08:19 PM",
   "topCities": [
     {
       "name": "Long Beach",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Chula Vista",
@@ -16,40 +16,35 @@
       "count": 7
     },
     {
-      "name": "Oakland",
-      "count": 7
+      "name": "San Rafael",
+      "count": 6
     },
     {
       "name": "San Francisco",
-      "count": 7
+      "count": 6
+    },
+    {
+      "name": "Oakland",
+      "count": 6
     },
     {
       "name": "Wilmington",
       "count": 4
     },
     {
-      "name": "San Rafael",
-      "count": 4
+      "name": "Vallejo",
+      "count": 3
     },
     {
-      "name": "Vallejo",
-      "count": 4
+      "name": "Dixon",
+      "count": 3
     },
     {
       "name": "Richmond",
       "count": 3
-    },
-    {
-      "name": "Pacheco",
-      "count": 3
     }
   ],
   "topJobs": [
-    {
-      "title": "Operations Labor Manager",
-      "count": 6,
-      "payRange": ""
-    },
     {
       "title": "Project Manager",
       "count": 6,
@@ -64,11 +59,6 @@
       "title": "Deckhand",
       "count": 5,
       "payRange": ""
-    },
-    {
-      "title": "Crane Operator",
-      "count": 4,
-      "payRange": "$71,573 - $234,000/yr"
     },
     {
       "title": "Deck Engineer",
@@ -94,12 +84,22 @@
       "title": "Pilebuck",
       "count": 4,
       "payRange": ""
+    },
+    {
+      "title": "Quality Control Manager",
+      "count": 4,
+      "payRange": ""
+    },
+    {
+      "title": "Site Safety & Health Officer",
+      "count": 4,
+      "payRange": ""
     }
   ],
   "topCompanies": [
     {
       "name": "SSA Marine",
-      "count": 37
+      "count": 38
     },
     {
       "name": "HME Construction",
@@ -107,22 +107,22 @@
     },
     {
       "name": "Curtin Maritime",
-      "count": 31
+      "count": 30
     },
     {
       "name": "Manson Construction",
-      "count": 28
+      "count": 29
+    },
+    {
+      "name": "Pasha Group",
+      "count": 11
     },
     {
       "name": "Total Industries",
-      "count": 13
+      "count": 11
     },
     {
       "name": "Bellingham Marine",
-      "count": 12
-    },
-    {
-      "name": "Sealaska",
       "count": 11
     },
     {
@@ -130,11 +130,11 @@
       "count": 10
     },
     {
-      "name": "Pasha Group",
+      "name": "Marine Group Boat Works",
       "count": 9
     },
     {
-      "name": "Phillips 66",
+      "name": "Sealaska",
       "count": 9
     }
   ]
